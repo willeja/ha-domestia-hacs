@@ -44,7 +44,7 @@ class DomestiaClimate(ClimateEntity):
         return f"domestia_climate_{self.acc['id']}"
 
     @property
-    def temperature_unit(self):
+    def native_temperature_unit(self):
         return UnitOfTemperature.CELSIUS
 
     @property
@@ -60,11 +60,11 @@ class DomestiaClimate(ClimateEntity):
         return self._hvac_mode
 
     @property
-    def current_temperature(self):
+    def native_current_temperature(self):
         return self._current_temp
 
     @property
-    def target_temperature(self):
+    def native_target_temperature(self):
         return self._target_temp
 
     # ---------------------------------------------------------
